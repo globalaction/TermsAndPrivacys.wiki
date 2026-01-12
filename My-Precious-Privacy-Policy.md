@@ -1,28 +1,60 @@
 My Precious Privacy Policy
-Last Updated: December 2, 2025
+Last Updated: January 12, 2026
 
-【TAD Games】we operates the mobile application 【My Precious】 (the "Service"). This page informs you of our policies regarding the collection, use and disclosure of personal data when you use our Service.
+TAD Games (“we,” “our,” or “us”) operates the mobile application My Precious (the “Service”). This Privacy Policy explains how we collect, use, and protect your personal information when you use our Service.
+1. Information We Collect
 
-    Information We Collect
-    a. Device Identifiers: We may collect your IDFA (iOS) or GAID (Android) through Adapty SDK for purchase analytics and fraud prevention.
-    b. Purchase Events: Transaction date, product ID, currency and price.
-    c. Crash & Usage Data: Anonymous metrics via standard Apple/Google analytics to improve stability.
-    How We Use Data
-        Provide and maintain the Service
-        Process subscription purchases
-        Detect and prevent fraud
-        Generate anonymous analytics reports
-    Legal Basis (GDPR)
-        Contract: processing required to deliver paid features
-        Legitimate interests: analytics and fraud prevention
-        Consent: where applicable, we request IDFA/GAID permission
+When you use My Precious, we may collect the following types of information:
 
-Children
-We do not knowingly collect personal data from children under 13. If you believe we have inadvertently collected such data, please contact us for immediate deletion.
+    Personal Information: We may collect your name to support essential app functions such as account management, developer notifications, and personalized support.
 
-Changes to This Policy
-We will post any material changes on this page and update the "Last Updated" date.
+    Device Identifiers: We may collect your IDFA (iOS) or GAID (Android) through the Adapty SDK for purchase tracking, analytics, and fraud prevention.
 
-Contact
+    Purchase Data: Transaction details such as date, product ID, currency, and price for processing and verifying in‑app purchases.
+
+    Crash and Usage Data: Anonymous analytics and crash reports collected via standard Apple/Google services to improve app stability and performance.
+
+2. How We Use Your Data
+
+We use the information we collect to:
+
+    Provide and maintain the Service
+
+    Manage user accounts and related app functionality
+
+    Process subscription purchases
+
+    Communicate with users when necessary (e.g., technical or support matters)
+
+    Detect and prevent fraudulent activity
+
+    Analyze usage trends to improve the Service
+
+3. Data Sharing
+
+We do not share your personal information with any third‑party companies or institutions, unless required for the core operation of the Service (such as Google Play services, Apple services, or payment processors).
+4. Data Retention and Deletion
+
+At present, we do not provide an in‑app option for deleting personal data.
+If you wish to request deletion of your personal data, please contact us at [liuyunpeng1985@gmail.com](mailto:liuyunpeng1985@gmail.com). We will process your request within a reasonable timeframe, subject to applicable legal and operational requirements.
+5. Legal Basis for Processing (GDPR)
+
+For users in the European Economic Area (EEA), our legal bases for processing data include:
+
+    Contractual necessity: Processing required to deliver paid or subscribed features
+
+    Legitimate interests: Analytics, fraud prevention, and service improvements
+
+    Consent: Where applicable, we will request your consent to access advertising identifiers (IDFA/GAID)
+
+6. Children’s Privacy
+
+We do not knowingly collect personal data from children under the age of 13. If you believe we have inadvertently collected such information, please contact us immediately for deletion.
+7. Changes to This Policy
+
+We may update this Privacy Policy from time to time. Any changes will be posted on this page, and the “Last Updated” date above will be revised accordingly.
+8. Contact Us
+
+If you have any questions or requests regarding this Privacy Policy or our data practices, please contact us:
 Data Controller: TAD Games
-Email: liuyunpeng1985@gmail.com
+Email: [liuyunpeng1985@gmail.com](mailto:liuyunpeng1985@gmail.com)
