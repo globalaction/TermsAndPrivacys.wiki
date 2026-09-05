@@ -1,5 +1,3 @@
-# TAD Games Privacy Policy
-
 Last updated: 2026‑09‑05
 
 ## Privacy Policy
