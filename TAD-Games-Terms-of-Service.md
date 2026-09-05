@@ -1,4 +1,4 @@
-TAD Games Terms of Service (for Web‑Based Games)
+TAD Games Terms of Service
 
 Last updated: 2026‑09‑05
 
