@@ -1,8 +1,4 @@
-TAD Games Terms of Service
-
 Last updated: 2026‑09‑05
-
-## TAD Games Terms of Service
 
 TAD Games develops fun social games and applications (hereinafter referred to as the “Games”). Thank you for playing!
 
