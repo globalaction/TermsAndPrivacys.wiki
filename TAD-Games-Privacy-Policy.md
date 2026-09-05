@@ -23,8 +23,6 @@ We collect gameplay‑related events associated with the UUID: level‑id, play 
 
 - We **do not persist raw IP addresses** on our servers; IP is discarded immediately upon request processing.
 - We do not collect your name, email, phone number, address or any contact information unless you voluntarily send us an email for support.
-- We do not read device‑system identifiers, advertising IDs or other hardware‑level device IDs.
-- We do not embed third‑party analytics SDKs, tracking scripts or advertising trackers inside our games.
 
 > 
 > When you send support emails to us, we will store your email address and message content only to reply and resolve your request.
@@ -32,7 +30,6 @@ We collect gameplay‑related events associated with the UUID: level‑id, play 
 ### 2. How We Use Your Data
 
 - To aggregate and analyse gameplay patterns, debug issues, balance game difficulty and optimise overall user experience.
-- To allow us to fulfil data‑deletion requests: we can locate and remove all gameplay records linked to a given UUID.
 - We **will never sell, rent or trade your data to third‑party companies for marketing or advertising purposes**.
 - We only disclose information if we are legally required to do so by law, court order or government authority.
 
@@ -60,10 +57,6 @@ We apply reasonable technical and organisational safeguards to protect stored ga
 
 Our games are intended for users aged 13 and older. We do not knowingly collect personal information from children under 13 years of age. If you believe we have received data from a child under 13, please contact us and we will remove such data immediately.
 
-### 7. Third‑Party Platforms
-
-When you play our games hosted on external platforms (CrazyGames and others), you are also subject to the privacy policies of those respective platforms. We are not responsible for data processing performed by external hosting platforms.
-
-### 8. Updates to this Privacy Policy
+### 7. Updates to this Privacy Policy
 
 We may revise this Privacy Policy occasionally. Material changes will be published on our public privacy‑policy page. Your continued use of our games after updates constitutes acceptance of the revised policy.
